@@ -1,0 +1,108 @@
+{
+  "supported": [
+    "thickness_um"
+  ],
+  "splits": {
+    "10.3390/coatings9030197": "test",
+    "10.3390/coatings15080961": "validation",
+    "10.48550/arxiv.1808.06587": "train",
+    "10.3390/coatings9120826": "train",
+    "10.3390/coatings12091286": "train",
+    "10.3390/met10111521": "train",
+    "10.3390/coatings10100937": "train"
+  },
+  "data_kind": [
+    "literature"
+  ],
+  "n": 55,
+  "sample_ids": [
+    "10.3390/coatings10100937::Al",
+    "10.3390/coatings10100937::Ph",
+    "10.3390/coatings10100937::Si",
+    "10.3390/coatings12091286::No. 1",
+    "10.3390/coatings12091286::No. 2",
+    "10.3390/coatings12091286::No. 2 solution @ 2.5 min",
+    "10.3390/coatings12091286::No. 2 solution @ 3.5 min",
+    "10.3390/coatings12091286::No. 2 solution @ 4.0 min",
+    "10.3390/coatings12091286::No. 3",
+    "10.3390/coatings12091286::No. 4",
+    "10.3390/coatings12091286::No. 5",
+    "10.3390/coatings12091286::No. 6",
+    "10.3390/coatings12091286::No. 7",
+    "10.3390/coatings12091286::No. 8",
+    "10.3390/coatings12091286::No. 9",
+    "10.3390/coatings15080961::A",
+    "10.3390/coatings15080961::B",
+    "10.3390/coatings15080961::C",
+    "10.3390/coatings15080961::D",
+    "10.3390/coatings15080961::E",
+    "10.3390/coatings15080961::F",
+    "10.3390/coatings15080961::G",
+    "10.3390/coatings15080961::H",
+    "10.3390/coatings15080961::I",
+    "10.3390/coatings9030197::No. 1",
+    "10.3390/coatings9030197::No. 2",
+    "10.3390/coatings9030197::No. 3",
+    "10.3390/coatings9030197::No. 4",
+    "10.3390/coatings9030197::No. 5",
+    "10.3390/coatings9030197::No. 6",
+    "10.3390/coatings9030197::No. 7",
+    "10.3390/coatings9030197::No. 8",
+    "10.3390/coatings9030197::No. 9",
+    "10.3390/coatings9120826::C-0",
+    "10.3390/coatings9120826::C-10",
+    "10.3390/coatings9120826::C-15",
+    "10.3390/coatings9120826::C-5",
+    "10.3390/met10111521::10 g/L phosphate hydrate; 0.025 A/cm²",
+    "10.3390/met10111521::10 g/L phosphate hydrate; 0.05 A/cm²",
+    "10.3390/met10111521::10 g/L phosphate hydrate; 0.1 A/cm²",
+    "10.3390/met10111521::10 g/L phosphate hydrate; 0.15 A/cm²",
+    "10.3390/met10111521::12 g/L phosphate hydrate; 0.025 A/cm²",
+    "10.3390/met10111521::12 g/L phosphate hydrate; 0.05 A/cm²",
+    "10.3390/met10111521::12 g/L phosphate hydrate; 0.1 A/cm²",
+    "10.3390/met10111521::12 g/L phosphate hydrate; 0.15 A/cm²",
+    "10.3390/met10111521::15 g/L phosphate hydrate; 0.025 A/cm²",
+    "10.3390/met10111521::15 g/L phosphate hydrate; 0.05 A/cm²",
+    "10.3390/met10111521::15 g/L phosphate hydrate; 0.1 A/cm²",
+    "10.3390/met10111521::15 g/L phosphate hydrate; 0.15 A/cm²",
+    "10.3390/met10111521::8 g/L phosphate hydrate; 0.025 A/cm²",
+    "10.3390/met10111521::8 g/L phosphate hydrate; 0.05 A/cm²",
+    "10.3390/met10111521::8 g/L phosphate hydrate; 0.1 A/cm²",
+    "10.3390/met10111521::8 g/L phosphate hydrate; 0.15 A/cm²",
+    "10.48550/arxiv.1808.06587::Bipolar 100 Hz",
+    "10.48550/arxiv.1808.06587::Bipolar 2000 Hz"
+  ],
+  "fingerprint": "a681979881619a5a4e6c6ab83b00ffa8690f8d1b2c4e531a0772cd789ecdf6e5",
+  "source_count": 0,
+  "config_hash": "5089f64fa2e7971da22fe5ca7b0d6d8b713f598e7b874ca7fb9a0699444de0b6",
+  "transfer": false,
+  "note": "集成概率为未校准代理分布估计；不是工程安全保证。",
+  "validation": {
+    "score": 0.11390575678260237,
+    "metrics": {
+      "thickness_um": {
+        "n": 9,
+        "mae": 6.8343454069561425,
+        "rmse": 6.869217872044185,
+        "nominal_95_interval_coverage": 1.0,
+        "interval_calibrated": false
+      }
+    }
+  },
+  "test": {
+    "score": 0.076666377208851,
+    "metrics": {
+      "thickness_um": {
+        "n": 9,
+        "mae": 4.59998263253106,
+        "rmse": 6.056105783370051,
+        "nominal_95_interval_coverage": 1.0,
+        "interval_calibrated": false
+      }
+    }
+  },
+  "version": "literature-1795653242025970000",
+  "promoted": true,
+  "comparison": null,
+  "ddpm": "DDPM 至少需要 20 条具有完整三阶段工艺的训练样本；现有静态文献不能伪装成时序"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "sample_id": "REPLACE-real-sample",
+    "study_group": "REPLACE-independent-batch",
+    "data_kind": "experimental",
+    "alloy": "AZ91D",
+    "electrolyte_family": "silicate_phosphate",
+    "stages": [
+      {
+        "voltage_v": null,
+        "negative_voltage_v": null,
+        "current_a_cm2": null,
+        "frequency_hz": null,
+        "duty_pct": null,
+        "duration_s": null
+      },
+      {
+        "voltage_v": null,
+        "negative_voltage_v": null,
+        "current_a_cm2": null,
+        "frequency_hz": null,
+        "duty_pct": null,
+        "duration_s": null
+      },
+      {
+        "voltage_v": null,
+        "negative_voltage_v": null,
+        "current_a_cm2": null,
+        "frequency_hz": null,
+        "duty_pct": null,
+        "duration_s": null
+      }
+    ],
+    "chemistry_g_l": {
+      "Na2SiO3": null,
+      "Na3PO4": null,
+      "KOH": null,
+      "KF": null,
+      "ZrO2": null,
+      "(NaPO3)6": null,
+      "C6H8O7·H2O": null,
+      "EDTA_ZnNa2": null,
+      "H3PO4": null,
+      "HMTA": null,
+      "IP6": null,
+      "K2ZrF6": null,
+      "NH4HF2": null,
+      "Na12Phy": null,
+      "Na2HPO4": null,
+      "Na2SiO3_liquid_glass_37pct": null,
+      "Na2WO4·2H2O": null,
+      "Na3PO4·12H2O": null,
+      "NaAlO2": null,
+      "NaF": null,
+      "NaOH": null
+    },
+    "outputs": {
+      "thickness_um": null,
+      "porosity_pct": null,
+      "hardness_hv": null,
+      "salt_spray_h": null,
+      "adhesion_mpa": null,
+      "thermal_cycles": null,
+      "wear_rate_mm3_nm": null,
+      "log10_icorr_a_cm2": null,
+      "inner_um": null,
+      "transition_um": null,
+      "outer_um": null
+    },
+    "protocol": "填写实际测试条件和失效判据"
+  }
+]

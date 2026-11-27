@@ -1,0 +1,19 @@
+{
+  "targets": {
+    "thickness_um": [
+      40,
+      60
+    ],
+    "hardness_hv": [
+      1200,
+      null
+    ]
+  },
+  "objectives": {
+    "hardness_hv": "max",
+    "porosity_pct": "min"
+  },
+  "population": 48,
+  "generations": 12,
+  "swarm_steps": 10
+}

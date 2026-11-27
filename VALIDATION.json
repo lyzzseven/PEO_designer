@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-26",
+  "python": "3.10.19",
+  "torch": "2.4.1",
+  "core_tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "live_http_acceptance": [
+    "literature prediction",
+    "demo prediction",
+    "conditional DDPM inverse + NSGA-II + MOPSO",
+    "active recommendation",
+    "synthetic feedback transaction",
+    "incremental training and validation promotion"
+  ],
+  "visual_qa": [
+    "1440px overview inspected",
+    "1440px demo inverse-design page inspected"
+  ],
+  "real_samples": 55,
+  "real_study_groups": 7,
+  "real_supported_outputs": [
+    "thickness_um"
+  ],
+  "limitations": [
+    "device bounds are editable examples",
+    "probabilities not calibrated",
+    "full PDE PINN and SEM diffusion not implemented",
+    "full multi-performance workflow uses isolated synthetic data"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "seed": 42,
+  "ensemble_size": 5,
+  "epochs": 60,
+  "width": 32,
+  "stage_bounds": {
+    "voltage_v": [
+      100.0,
+      550.0
+    ],
+    "negative_voltage_v": [
+      0.0,
+      150.0
+    ],
+    "current_a_cm2": [
+      0.001,
+      0.2
+    ],
+    "frequency_hz": [
+      50.0,
+      3000.0
+    ],
+    "duty_pct": [
+      5.0,
+      80.0
+    ],
+    "duration_s": [
+      30.0,
+      1200.0
+    ]
+  },
+  "chemistry_bounds": {
+    "Na2SiO3": [
+      0.0,
+      20.0
+    ],
+    "Na3PO4": [
+      0.0,
+      20.0
+    ],
+    "KOH": [
+      0.0,
+      20.0
+    ],
+    "KF": [
+      0.0,
+      20.0
+    ],
+    "ZrO2": [
+      0.0,
+      20.0
+    ],
+    "(NaPO3)6": [
+      0.0,
+      20.0
+    ],
+    "C6H8O7·H2O": [
+      0.0,
+      20.0
+    ],
+    "EDTA_ZnNa2": [
+      0.0,
+      20.0
+    ],
+    "H3PO4": [
+      0.0,
+      20.0
+    ],
+    "HMTA": [
+      0.0,
+      20.0
+    ],
+    "IP6": [
+      0.0,
+      20.0
+    ],
+    "K2ZrF6": [
+      0.0,
+      20.0
+    ],
+    "NH4HF2": [
+      0.0,
+      20.0
+    ],
+    "Na12Phy": [
+      0.0,
+      20.0
+    ],
+    "Na2HPO4": [
+      0.0,
+      20.0
+    ],
+    "Na2SiO3_liquid_glass_37pct": [
+      0.0,
+      20.0
+    ],
+    "Na2WO4·2H2O": [
+      0.0,
+      20.0
+    ],
+    "Na3PO4·12H2O": [
+      0.0,
+      20.0
+    ],
+    "NaAlO2": [
+      0.0,
+      20.0
+    ],
+    "NaF": [
+      0.0,
+      20.0
+    ],
+    "NaOH": [
+      0.0,
+      20.0
+    ]
+  },
+  "design_salts": [
+    "Na2SiO3",
+    "Na3PO4",
+    "KOH",
+    "ZrO2"
+  ],
+  "alloys": [
+    "AZ31B",
+    "AZ91D",
+    "WE43",
+    "AZ31",
+    "LA141"
+  ],
+  "families": [
+    "silicate",
+    "phosphate",
+    "silicate_phosphate",
+    "aluminate_fluoride",
+    "phosphate_fluoride",
+    "silicate_fluoride",
+    "other"
+  ],
+  "design_alloys": [
+    "AZ31B",
+    "AZ91D",
+    "WE43"
+  ],
+  "outputs": {
+    "thickness_um": [
+      60.0,
+      0.0,
+      300.0
+    ],
+    "porosity_pct": [
+      10.0,
+      0.0,
+      100.0
+    ],
+    "hardness_hv": [
+      1200.0,
+      0.0,
+      4000.0
+    ],
+    "salt_spray_h": [
+      1000.0,
+      0.0,
+      10000.0
+    ],
+    "adhesion_mpa": [
+      80.0,
+      0.0,
+      500.0
+    ],
+    "thermal_cycles": [
+      100.0,
+      0.0,
+      10000.0
+    ],
+    "wear_rate_mm3_nm": [
+      1e-05,
+      0.0,
+      1.0
+    ],
+    "log10_icorr_a_cm2": [
+      8.0,
+      -15.0,
+      1.0
+    ],
+    "inner_um": [
+      10.0,
+      0.0,
+      100.0
+    ],
+    "transition_um": [
+      40.0,
+      0.0,
+      150.0
+    ],
+    "outer_um": [
+      20.0,
+      0.0,
+      100.0
+    ]
+  },
+  "objectives": {
+    "salt_spray_h": "max",
+    "hardness_hv": "max",
+    "adhesion_mpa": "max",
+    "porosity_pct": "min"
+  },
+  "targets": {
+    "thickness_um": [
+      40.0,
+      60.0
+    ],
+    "salt_spray_h": [
+      1000.0,
+      null
+    ],
+    "hardness_hv": [
+      1200.0,
+      null
+    ],
+    "adhesion_mpa": [
+      80.0,
+      null
+    ],
+    "thermal_cycles": [
+      100.0,
+      null
+    ],
+    "inner_um": [
+      5.0,
+      10.0
+    ],
+    "transition_um": [
+      20.0,
+      40.0
+    ],
+    "outer_um": [
+      10.0,
+      20.0
+    ]
+  },
+  "hardware": {
+    "max_power_w_cm2": 75.0,
+    "max_total_duration_s": 2400.0,
+    "max_total_salt_g_l": 50.0
+  },
+  "physics": {
+    "weight": 0.02,
+    "faraday_enabled": false,
+    "efficiency_upper": 1.0,
+    "molar_mass_g_mol": 40.304,
+    "density_g_cm3": 3.58,
+    "electrons": 2.0
+  },
+  "active": {
+    "exploration": 0.3,
+    "min_pof": 0.01,
+    "min_distance": 0.02
+  },
+  "notice": "设备范围为示例，投实验前须按设备、基体及电解液实际窗口修改。"
+}
